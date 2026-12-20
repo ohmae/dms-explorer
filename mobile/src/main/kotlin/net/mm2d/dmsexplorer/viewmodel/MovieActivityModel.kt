@@ -220,6 +220,7 @@ class MovieActivityModel(
     private fun selectNext(): Boolean =
         when (repeatMode) {
             RepeatMode.PLAY_ONCE -> false
+
             RepeatMode.SEQUENTIAL ->
                 serverModel?.selectNextEntity(MediaServerModel.SCAN_MODE_SEQUENTIAL) ?: false
 
@@ -232,6 +233,7 @@ class MovieActivityModel(
     private fun selectPrevious(): Boolean =
         when (repeatMode) {
             RepeatMode.PLAY_ONCE -> false
+
             RepeatMode.SEQUENTIAL ->
                 serverModel?.selectPreviousEntity(MediaServerModel.SCAN_MODE_SEQUENTIAL) ?: false
 

@@ -60,6 +60,7 @@ internal class MovieActivityPipHelperOreo(
                 }
 
                 Const.ACTION_NEXT -> model.onClickNext()
+
                 Const.ACTION_PREV -> model.onClickPrevious()
             }
         }

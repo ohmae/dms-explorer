@@ -49,6 +49,7 @@ class CdsContentEntity(
                 }
 
                 ContentType.PHOTO -> stringJoiner.join(CdsFormatter.makeDate(rawEntity))
+
                 ContentType.CONTAINER -> {
                     stringJoiner.join(CdsFormatter.makeChannel(rawEntity))
                     stringJoiner.join(CdsFormatter.makeDate(rawEntity), ' ')
